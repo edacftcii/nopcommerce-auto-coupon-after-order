@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "CSsg6YvPJl9QodXvw1HluS0JvhsUIxipFynO0qlsPiQ=",
+  "Source": "Nop.Plugin.Discounts.AutoCouponAfterOrder",
+  "BasePath": "_content/Nop.Plugin.Discounts.AutoCouponAfterOrder",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
