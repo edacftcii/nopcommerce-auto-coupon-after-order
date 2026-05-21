@@ -1,10 +1,6 @@
-/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.csproj.AssemblyReference.cache
-/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.GeneratedMSBuildEditorConfig.editorconfig
-/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.csproj.CoreCompileInputs.cache
-/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.RazorAssemblyInfo.cache
-/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.RazorAssemblyInfo.cs
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/Views/AutoCoupon/Configure.cshtml
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/Views/AutoCoupon/LogList.cshtml
+/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/Views/Shared/Components/AutoCoupon/Default.cshtml
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/Views/_ViewImports.cshtml
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/plugin.json
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/Nop.Plugin.Discounts.AutoCouponAfterOrder.deps.json
@@ -298,6 +294,11 @@
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/refs/System.Xml.XPath.dll
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/refs/System.Xml.XPath.XDocument.dll
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/refs/WindowsBase.dll
+/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.csproj.AssemblyReference.cache
+/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.GeneratedMSBuildEditorConfig.editorconfig
+/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.csproj.CoreCompileInputs.cache
+/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.RazorAssemblyInfo.cache
+/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.RazorAssemblyInfo.cs
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/staticwebassets.build.json
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/staticwebassets.development.json
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/scopedcss/bundle/Nop.Plugin.Discounts.AutoCouponAfterOrder.styles.css
@@ -306,4 +307,3 @@
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/refint/Nop.Plugin.Discounts.AutoCouponAfterOrder.dll
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/Nop.Plugin.Discounts.AutoCouponAfterOrder.pdb
 /Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Plugins/Nop.Plugin.Discounts.AutoCouponAfterOrder/obj/Debug/net6.0/ref/Nop.Plugin.Discounts.AutoCouponAfterOrder.dll
-/Users/eda/Projects/nopCommerce_4_50_product_ribbon/src/Presentation/Nop.Web/Plugins/Discounts.AutoCouponAfterOrder/Views/Shared/Components/AutoCoupon/Default.cshtml
